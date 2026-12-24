@@ -69,7 +69,7 @@ Versions:
 #include <sdktools>
 #include <clientprefs>
 
-#define PLUGIN_VERSION "1.5.2-srcdslab"
+#define PLUGIN_VERSION "1.5.3-srcdslab"
 #define TOTAL_SOUNDS 12
 
 #define TWENTY 0
